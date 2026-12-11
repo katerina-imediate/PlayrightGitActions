@@ -16,7 +16,6 @@ test.describe(`Fail Signup Test`, async () => {
     });
 
     const apiStatusCode:number = signupApiResponse.statusText()
-
     expect(apiStatusCode,`verify status text`).toBe("Bad Request")
 
   });
